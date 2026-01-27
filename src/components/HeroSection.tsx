@@ -3,17 +3,27 @@ import { Button } from '@/components/ui/button';
 import profilePhoto from '@/assets/profile-photo.jpg';
 
 const HeroSection = () => {
+  const handleDownloadResume = () => {
+    // Create a link to download the resume
+    const link = document.createElement('a');
+    link.href = '/Ingabire_Nelly_Resume.pdf';
+    link.download = 'Ingabire_Nelly_Resume.pdf';
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+  };
+
   return (
-    <section className="min-h-screen flex">
+    <section id="home" className="min-h-screen flex">
       {/* Left Side - Light */}
-      <div className="w-full lg:w-1/2 bg-hero-light flex items-center justify-center px-6 lg:px-16 py-24 lg:py-0">
+      <div className="w-full lg:w-1/2 bg-hero-light dark:bg-hero-dark flex items-center justify-center px-6 lg:px-16 py-24 lg:py-0">
         <div className="max-w-lg animate-slide-in-left">
           <p className="text-muted-foreground text-lg mb-4">Hi, I am</p>
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-bold mb-4 text-foreground">
             Ingabire Nelly
           </h1>
           <p className="text-accent text-lg lg:text-xl mb-8">
-            Software Engineering Student / Full-Stack Developer
+            Software Engineering Student | Full-Stack Developer | Trainer
           </p>
           <p className="text-muted-foreground text-base lg:text-lg mb-10 leading-relaxed">
             Building modern, scalable web applications and mentoring aspiring developers.
@@ -26,7 +36,7 @@ const HeroSection = () => {
               className="rounded-full px-8 py-6 bg-foreground text-background hover:bg-foreground/90 transition-all"
               asChild
             >
-              <a href="mailto:ingabirenelly098@gmail.com">
+              <a href="#contact">
                 <Mail className="mr-2 h-4 w-4" />
                 Send an Email
               </a>
@@ -34,12 +44,10 @@ const HeroSection = () => {
             <Button
               variant="outline"
               className="rounded-full px-8 py-6 border-foreground hover:bg-foreground hover:text-background transition-all"
-              asChild
+              onClick={handleDownloadResume}
             >
-              <a href="#resume">
-                <Download className="mr-2 h-4 w-4" />
-                Download Resume
-              </a>
+              <Download className="mr-2 h-4 w-4" />
+              Download Resume
             </Button>
           </div>
 
@@ -75,18 +83,19 @@ const HeroSection = () => {
       </div>
 
       {/* Right Side - Dark with Photo */}
-      <div className="hidden lg:flex w-1/2 bg-hero-dark items-center justify-center relative overflow-hidden">
-        <div className="absolute inset-0 bg-gradient-to-br from-hero-dark via-hero-dark to-accent/10" />
+      <div className="hidden lg:flex w-1/2 bg-hero-dark dark:bg-hero-light items-center justify-center relative overflow-hidden">
+        <div className="absolute inset-0 bg-gradient-to-br from-hero-dark dark:from-hero-light via-hero-dark dark:via-hero-light to-accent/10" />
         <div className="relative z-10 animate-slide-in-right">
-          <img
-            src={profilePhoto}
-            alt="Ingabire Nelly"
-            className="w-[400px] h-[500px] object-cover object-top"
-            style={{
-              maskImage: 'linear-gradient(to bottom, black 80%, transparent 100%)',
-              WebkitMaskImage: 'linear-gradient(to bottom, black 80%, transparent 100%)',
-            }}
-          />
+          <div className="relative">
+            <div className="w-80 h-80 rounded-full overflow-hidden border-4 border-accent/30 shadow-2xl">
+              <img
+                src={profilePhoto}
+                alt="Ingabire Nelly"
+                className="w-full h-full object-cover object-top"
+              />
+            </div>
+            <div className="absolute -inset-4 rounded-full border border-accent/20 animate-pulse" />
+          </div>
         </div>
       </div>
     </section>
