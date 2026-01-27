@@ -72,8 +72,8 @@ const ContactSection = () => {
   ];
 
   const socialLinks = [
-    { icon: Github, href: 'https://github.com', label: 'GitHub' },
-    { icon: Linkedin, href: 'https://linkedin.com', label: 'LinkedIn' },
+    { icon: Github, href: 'https://github.com/IngabireNelly', label: 'GitHub' },
+    { icon: Linkedin, href: 'https://www.linkedin.com/in/ingabire-nelly-ba4b6331a/', label: 'LinkedIn' },
   ];
 
   return (

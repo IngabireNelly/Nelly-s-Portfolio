@@ -61,7 +61,7 @@ const HeroSection = () => {
               <Mail size={20} />
             </a>
             <a
-              href="https://github.com"
+              href="https://github.com/IngabireNelly"
               target="_blank"
               rel="noopener noreferrer"
               className="w-12 h-12 rounded-full border border-border flex items-center justify-center hover:bg-foreground hover:text-background transition-all"
@@ -70,7 +70,7 @@ const HeroSection = () => {
               <Github size={20} />
             </a>
             <a
-              href="https://linkedin.com"
+              href="https://www.linkedin.com/in/ingabire-nelly-ba4b6331a/"
               target="_blank"
               rel="noopener noreferrer"
               className="w-12 h-12 rounded-full border border-border flex items-center justify-center hover:bg-foreground hover:text-background transition-all"
