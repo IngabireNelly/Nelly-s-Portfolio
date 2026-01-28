@@ -3,12 +3,7 @@ import { Button } from '@/components/ui/button';
 
 const ResumeSection = () => {
   const handleDownloadResume = () => {
-    const link = document.createElement('a');
-    link.href = '/Ingabire_Nelly_Resume.pdf';
-    link.download = 'Ingabire_Nelly_Resume.pdf';
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
+    window.open('https://raw.githubusercontent.com/IngabireNelly/Nelly_Ingabire_CV.pdf/main/Ingabire%20Nelly%20cv.pdf', '_blank');
   };
 
   const education = {
