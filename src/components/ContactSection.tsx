@@ -130,44 +130,44 @@ const ContactSection = () => {
           {/* Contact Form */}
           <form ref={formRef} onSubmit={handleSubmit} className="space-y-5">
             <div className="grid sm:grid-cols-2 gap-5">
-              <Input
-                name="from_name"
-                placeholder="Your Name"
-                value={formData.name}
-                onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                className="bg-primary-foreground/5 border-primary-foreground/10 text-primary-foreground placeholder:text-primary-foreground/40 h-12 rounded-xl"
-                required
-                disabled={isSubmitting}
-              />
-              <Input
-                type="email"
-                name="from_email"
-                placeholder="Your Email"
-                value={formData.email}
-                onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                className="bg-primary-foreground/5 border-primary-foreground/10 text-primary-foreground placeholder:text-primary-foreground/40 h-12 rounded-xl"
-                required
-                disabled={isSubmitting}
-              />
-            </div>
             <Input
-              name="subject"
-              placeholder="Subject"
-              value={formData.subject}
-              onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
-              className="bg-primary-foreground/5 border-primary-foreground/10 text-primary-foreground placeholder:text-primary-foreground/40 h-12 rounded-xl"
+              name="from_name"
+              placeholder="Your Name"
+              value={formData.name}
+              onChange={(e) => setFormData({ ...formData, name: e.target.value })}
+              className="bg-white/10 border-white/20 text-white placeholder:text-white/50 h-12 rounded-xl"
               required
               disabled={isSubmitting}
             />
-            <Textarea
-              name="message"
-              placeholder="Your Message"
-              value={formData.message}
-              onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-              className="bg-primary-foreground/5 border-primary-foreground/10 text-primary-foreground placeholder:text-primary-foreground/40 min-h-[150px] rounded-xl resize-none"
+            <Input
+              type="email"
+              name="from_email"
+              placeholder="Your Email"
+              value={formData.email}
+              onChange={(e) => setFormData({ ...formData, email: e.target.value })}
+              className="bg-white/10 border-white/20 text-white placeholder:text-white/50 h-12 rounded-xl"
               required
               disabled={isSubmitting}
             />
+          </div>
+          <Input
+            name="subject"
+            placeholder="Subject"
+            value={formData.subject}
+            onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
+            className="bg-white/10 border-white/20 text-white placeholder:text-white/50 h-12 rounded-xl"
+            required
+            disabled={isSubmitting}
+          />
+          <Textarea
+            name="message"
+            placeholder="Your Message"
+            value={formData.message}
+            onChange={(e) => setFormData({ ...formData, message: e.target.value })}
+            className="bg-white/10 border-white/20 text-white placeholder:text-white/50 min-h-[150px] rounded-xl resize-none"
+            required
+            disabled={isSubmitting}
+          />
             <Button
               type="submit"
               disabled={isSubmitting}
