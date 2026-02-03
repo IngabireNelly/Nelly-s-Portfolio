@@ -1,0 +1,3 @@
+com\auca\servlet\HelloServlet.class
+com\auca\servlet\LoginServlet.class
+com\auca\servlet\RedirectServlet.class
